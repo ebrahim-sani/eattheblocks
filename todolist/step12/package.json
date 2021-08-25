@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev-front": "ENV=development node_modules/.bin/webpack --watch",
-    "dev-back": "nodemon server.js",
-    "start": "node server.js"
+    "dev-front": "node init && ENV=development node_modules/.bin/webpack --watch",
+    "dev-back": "node init && nodemon server.js",
+    "start": "node init && node server.js"
   },
   "keywords": [],
   "author": "",

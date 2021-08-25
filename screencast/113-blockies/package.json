@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "static-server public"
+    "start": "node init && static-server public"
   },
   "keywords": [],
   "author": "",

@@ -7,6 +7,6 @@ dist
 .DS_STORE
 tags.*
 dapp-30/day99-university
-**/.env
 credentials.json
 google-auth-token.json
+config.bat
